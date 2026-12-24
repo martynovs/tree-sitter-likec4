@@ -13,14 +13,14 @@ autoexamples = false
 
 build = "bindings/rust/build.rs"
 include = [
-  "bindings/rust/*",
-  "grammar.js",
-  "src/parser.c",
-  "src/node-types.json",
-  "src/tree_sitter/*",
-  "LICENSE",
-  "README.md",
-  "UPSTREAM",
+  "/bindings/rust/*",
+  "/grammar.js",
+  "/src/parser.c",
+  "/src/node-types.json",
+  "/src/tree_sitter/*",
+  "/LICENSE",
+  "/README.md",
+  "/UPSTREAM",
 ]
 
 [lib]
