@@ -1,0 +1,34 @@
+{
+  "grammars": [
+    {
+      "name": "likec4",
+      "camelcase": "LikeC4",
+      "scope": "source.likec4",
+      "file-types": ["c4", "likec4"],
+      "injection-regex": "^(likec4|c4)$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "LikeC4 grammar for tree-sitter, generated from likec4/likec4",
+    "authors": [
+      {
+        "name": "Sergey Martynov",
+        "email": "martynovs@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/martynovs/tree-sitter-likec4"
+    }
+  },
+  "bindings": {
+    "c": false,
+    "go": false,
+    "node": false,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}

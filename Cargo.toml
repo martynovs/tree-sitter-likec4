@@ -1,0 +1,36 @@
+[package]
+name = "tree-sitter-likec4"
+version = "0.1.0"
+description = "LikeC4 grammar for tree-sitter, generated from likec4/likec4's Langium grammar"
+authors = ["Sergey Martynov <martynovs@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+keywords = ["incremental", "parsing", "tree-sitter", "likec4", "c4"]
+categories = ["parser-implementations", "parsing", "text-editors"]
+repository = "https://github.com/martynovs/tree-sitter-likec4"
+edition = "2021"
+autoexamples = false
+
+build = "bindings/rust/build.rs"
+include = [
+  "bindings/rust/*",
+  "grammar.js",
+  "src/parser.c",
+  "src/node-types.json",
+  "src/tree_sitter/*",
+  "LICENSE",
+  "README.md",
+  "UPSTREAM",
+]
+
+[lib]
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[build-dependencies]
+cc = "1.2"
+
+[dev-dependencies]
+tree-sitter = "0.27"

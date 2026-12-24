@@ -1,0 +1,5233 @@
+[
+  {
+    "type": "alt_steps",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "subflow_step",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "arrow_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "head",
+            "named": false
+          },
+          {
+            "type": "tail",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "arrow_type",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "arrow_type",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "boolean",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "border_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "border",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "border_style_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "border_style_value",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "line_options",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "catch_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "steps_block",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "try_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "color_literal",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "hex_color",
+          "named": true
+        },
+        {
+          "type": "rgba_color",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "color_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "color",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_color_id",
+          "named": true
+        },
+        {
+          "type": "theme_color",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "custom_color",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "custom_color_id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "custom_color_id",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "id_terminal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "custom_element_properties",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "element_string_property",
+          "named": true
+        },
+        {
+          "type": "navigate_to_property",
+          "named": true
+        },
+        {
+          "type": "notation_property",
+          "named": true
+        },
+        {
+          "type": "notes_property",
+          "named": true
+        },
+        {
+          "type": "style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "custom_relation_properties",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "multiple_property",
+          "named": true
+        },
+        {
+          "type": "notation_property",
+          "named": true
+        },
+        {
+          "type": "notes_property",
+          "named": true
+        },
+        {
+          "type": "relation_navigate_to_property",
+          "named": true
+        },
+        {
+          "type": "relation_string_property",
+          "named": true
+        },
+        {
+          "type": "relationship_style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployed_instance",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "deployed_instance_body",
+          "named": true
+        },
+        {
+          "type": "element_ref",
+          "named": true
+        },
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployed_instance_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployment_relation_false",
+          "named": true
+        },
+        {
+          "type": "element_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_node",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      },
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployment_node_body",
+          "named": true
+        },
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_node_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployed_instance",
+          "named": true
+        },
+        {
+          "type": "deployment_node",
+          "named": true
+        },
+        {
+          "type": "deployment_relation_false",
+          "named": true
+        },
+        {
+          "type": "element_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_node_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "deployment_relation_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "relation_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_relation_false",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "deployment_relation_body",
+          "named": true
+        },
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_relation_true",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "deployment_relation_body",
+          "named": true
+        },
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "deployment_view_body",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployment_view_rule",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        },
+        {
+          "type": "view_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view_rule",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "deployment_view_rule_group",
+          "named": true
+        },
+        {
+          "type": "deployment_view_rule_predicate",
+          "named": true
+        },
+        {
+          "type": "deployment_view_rule_style",
+          "named": true
+        },
+        {
+          "type": "view_rule_ancestors",
+          "named": true
+        },
+        {
+          "type": "view_rule_auto_layout",
+          "named": true
+        },
+        {
+          "type": "view_rule_rank",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view_rule_group",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "border_property",
+          "named": true
+        },
+        {
+          "type": "color_property",
+          "named": true
+        },
+        {
+          "type": "deployment_view_rule_group",
+          "named": true
+        },
+        {
+          "type": "deployment_view_rule_predicate",
+          "named": true
+        },
+        {
+          "type": "multiple_property",
+          "named": true
+        },
+        {
+          "type": "opacity_property",
+          "named": true
+        },
+        {
+          "type": "padding_size_property",
+          "named": true
+        },
+        {
+          "type": "shape_size_property",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "text_size_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view_rule_predicate",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "expressions",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deployment_view_rule_style",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expressions",
+          "named": true
+        },
+        {
+          "type": "notation_property",
+          "named": true
+        },
+        {
+          "type": "style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "description_file_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "descriptionFile",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "uri",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "diff_add",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "model_element",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "diff_remove",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "diff_remove_entry",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "diff_remove_entry",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "diff_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "diff_views",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "dynamic_view",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "directed_relation_expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr",
+          "named": true
+        },
+        {
+          "type": "outgoing_relation_expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "dynamic_view_body",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "dynamic_view_property",
+          "named": true
+        },
+        {
+          "type": "dynamic_view_rule",
+          "named": true
+        },
+        {
+          "type": "step_statement",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_display_variant_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "variant",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "dynamic_view_display_variant_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_display_variant_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "dynamic_view_global_predicate_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_include_predicate",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "expressions",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "dynamic_view_display_variant_property",
+          "named": true
+        },
+        {
+          "type": "view_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "dynamic_view_rule",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "dynamic_view_global_predicate_ref",
+          "named": true
+        },
+        {
+          "type": "dynamic_view_include_predicate",
+          "named": true
+        },
+        {
+          "type": "view_rule_auto_layout",
+          "named": true
+        },
+        {
+          "type": "view_rule_style_or_global_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "edge_routing_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "element",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      },
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "element_body",
+          "named": true
+        },
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "element",
+          "named": true
+        },
+        {
+          "type": "element_property",
+          "named": true
+        },
+        {
+          "type": "relation_false",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "element_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "element_string_property",
+          "named": true
+        },
+        {
+          "type": "element_style_property",
+          "named": true
+        },
+        {
+          "type": "icon_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "metadata_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_shape",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "element_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "summary",
+            "named": false
+          },
+          {
+            "type": "technology",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_style_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "style",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_view",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "element_ref",
+          "named": true
+        },
+        {
+          "type": "element_view_body",
+          "named": true
+        },
+        {
+          "type": "element_view_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_view_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "tags",
+          "named": true
+        },
+        {
+          "type": "view_property",
+          "named": true
+        },
+        {
+          "type": "view_rule",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "element_view_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "expression_v2",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr_or_with",
+          "named": true
+        },
+        {
+          "type": "relation_expr_or_with",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "expressions",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "expression_v2",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_deployment",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "extend_deployment_body",
+          "named": true
+        },
+        {
+          "type": "strict_fqn_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_deployment_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployed_instance",
+          "named": true
+        },
+        {
+          "type": "deployment_node",
+          "named": true
+        },
+        {
+          "type": "deployment_relation_true",
+          "named": true
+        },
+        {
+          "type": "extend_element_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_element_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "element",
+          "named": true
+        },
+        {
+          "type": "extend_element_property",
+          "named": true
+        },
+        {
+          "type": "relation_false",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_element_or_relation",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "extend_element_body",
+          "named": true
+        },
+        {
+          "type": "extend_relation_body",
+          "named": true
+        },
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "strict_fqn_element_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_element_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "element_string_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "metadata_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_relation_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "extend_relation_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "extend_relation_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "metadata_property",
+          "named": true
+        },
+        {
+          "type": "relation_string_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "finally_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "catch_block",
+          "named": true
+        },
+        {
+          "type": "steps_block",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_expr",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "fqn_ref_expr",
+          "named": true
+        },
+        {
+          "type": "not_equal",
+          "named": true
+        },
+        {
+          "type": "tag_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_expr_or_where",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr",
+          "named": true
+        },
+        {
+          "type": "where_element_expression",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_expr_or_with",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_element_properties",
+          "named": true
+        },
+        {
+          "type": "fqn_expr_or_where",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_expressions",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        },
+        {
+          "type": "sticky_dot",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fqn_ref_expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "dot_underscore",
+          "named": true
+        },
+        {
+          "type": "dot_wildcard",
+          "named": true
+        },
+        {
+          "type": "fqn_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_dynamic_predicate_group",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "dynamic_view_include_predicate",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_predicate_group",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "view_rule_predicate",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_style",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "global_style_id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expressions",
+          "named": true
+        },
+        {
+          "type": "notation_property",
+          "named": true
+        },
+        {
+          "type": "style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_style_group",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "global_style_id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "view_rule_style",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "global_style_id",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "globals",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "global_dynamic_predicate_group",
+          "named": true
+        },
+        {
+          "type": "global_predicate_group",
+          "named": true
+        },
+        {
+          "type": "global_style",
+          "named": true
+        },
+        {
+          "type": "global_style_group",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "hash_id",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "hash",
+          "named": true
+        },
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "hex_color",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "hash",
+          "named": true
+        },
+        {
+          "type": "hex",
+          "named": true
+        },
+        {
+          "type": "id_terminal",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "icon_color_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "iconColor",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_color_id",
+          "named": true
+        },
+        {
+          "type": "theme_color",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "icon_id",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "lib_icon",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "icon_position_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "iconPosition",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "icon_position_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "icon_position_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "icon_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "icon",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "icon_id",
+          "named": true
+        },
+        {
+          "type": "uri",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "icon_size_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "iconSize",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "size_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "id",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "id_terminal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "imported",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "imports_from_poject",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "imported",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "in_out_relation_expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "incoming_relation_expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "incoming_relation_expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "like_c4_lib",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "lib_icon",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "like_c4_view_rule",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "deployment_view",
+          "named": true
+        },
+        {
+          "type": "dynamic_view",
+          "named": true
+        },
+        {
+          "type": "element_view",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "line_options",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "line_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "line",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "line_options",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "link_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "link",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "uri",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "markdown_or_string",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_string",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_array",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_attribute",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "metadata_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "metadata_attribute",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_filter_value",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "metadata_body",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "metadata_value",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        },
+        {
+          "type": "metadata_array",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "model",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "model_element",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "model_deployments",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "deployment_node",
+          "named": true
+        },
+        {
+          "type": "deployment_relation_true",
+          "named": true
+        },
+        {
+          "type": "extend_deployment",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "model_diff",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "diff_add",
+          "named": true
+        },
+        {
+          "type": "diff_remove",
+          "named": true
+        },
+        {
+          "type": "diff_string_property",
+          "named": true
+        },
+        {
+          "type": "diff_views",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "model_element",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "element",
+          "named": true
+        },
+        {
+          "type": "extend_element_or_relation",
+          "named": true
+        },
+        {
+          "type": "relation_true",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "model_views",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "like_c4_view_rule",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "view_rule_style_or_global_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "multiple_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "multiple",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "navigate_to_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "navigateTo",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "view_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "notation_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "notation",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "notes_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "notes",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "opacity_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "opacity",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "percent",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "outgoing_relation_expr",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expr",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "padding_size_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "padding",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "size_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "participant",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "rank_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "relation_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "relation_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_expr",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "directed_relation_expr",
+          "named": true
+        },
+        {
+          "type": "in_out_relation_expr",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_expr_or_where",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "relation_expr",
+          "named": true
+        },
+        {
+          "type": "where_relation_expression",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_expr_or_with",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_relation_properties",
+          "named": true
+        },
+        {
+          "type": "relation_expr_or_where",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_false",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_body",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_kind_dot_ref",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "dot",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_navigate_to_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "navigateTo",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "dynamic_view_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "metadata_property",
+          "named": true
+        },
+        {
+          "type": "relation_navigate_to_property",
+          "named": true
+        },
+        {
+          "type": "relation_string_property",
+          "named": true
+        },
+        {
+          "type": "relation_style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "technology",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_style_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "style",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "relationship_style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_true",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_ref",
+          "named": true
+        },
+        {
+          "type": "relation_body",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relationship_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "relationship_style_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "arrow_property",
+          "named": true
+        },
+        {
+          "type": "color_property",
+          "named": true
+        },
+        {
+          "type": "line_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "rgba_color",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "float",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "percent",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "shape_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "shape",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "element_shape",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "shape_size_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "size",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "size_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "size_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "sizing_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "sizing",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "sizing_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "sizing_value",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "globals",
+          "named": true
+        },
+        {
+          "type": "imports_from_poject",
+          "named": true
+        },
+        {
+          "type": "like_c4_lib",
+          "named": true
+        },
+        {
+          "type": "model",
+          "named": true
+        },
+        {
+          "type": "model_deployments",
+          "named": true
+        },
+        {
+          "type": "model_diff",
+          "named": true
+        },
+        {
+          "type": "model_views",
+          "named": true
+        },
+        {
+          "type": "specification_rule",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_color",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "custom_color",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "color_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_deployment_node_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "deployment_node_kind",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "element_style_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "specification_element_string_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_element_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "element_kind",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "element_style_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "metadata_property",
+          "named": true
+        },
+        {
+          "type": "specification_element_string_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_element_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "notation",
+            "named": false
+          },
+          {
+            "type": "summary",
+            "named": false
+          },
+          {
+            "type": "technology",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_relationship_kind",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "relationship_kind",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "multiple_property",
+          "named": true
+        },
+        {
+          "type": "relationship_style_property",
+          "named": true
+        },
+        {
+          "type": "specification_relationship_string_property",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_relationship_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "notation",
+            "named": false
+          },
+          {
+            "type": "technology",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_rule",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "specification_color",
+          "named": true
+        },
+        {
+          "type": "specification_deployment_node_kind",
+          "named": true
+        },
+        {
+          "type": "specification_element_kind",
+          "named": true
+        },
+        {
+          "type": "specification_relationship_kind",
+          "named": true
+        },
+        {
+          "type": "specification_tag",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "specification_tag",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "tag",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "color_literal",
+          "named": true
+        },
+        {
+          "type": "custom_color_id",
+          "named": true
+        },
+        {
+          "type": "theme_color",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "step",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_relation_properties",
+          "named": true
+        },
+        {
+          "type": "element_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "step_series",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "custom_relation_properties",
+          "named": true
+        },
+        {
+          "type": "element_ref",
+          "named": true
+        },
+        {
+          "type": "relation_kind_dot_ref",
+          "named": true
+        },
+        {
+          "type": "step",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "step_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "alt_steps",
+          "named": true
+        },
+        {
+          "type": "step_series",
+          "named": true
+        },
+        {
+          "type": "subflow_step",
+          "named": true
+        },
+        {
+          "type": "try_step",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "steps_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "step_statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "strict_fqn_element_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        },
+        {
+          "type": "sticky_dot",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "strict_fqn_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        },
+        {
+          "type": "sticky_dot",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "style_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "border_property",
+          "named": true
+        },
+        {
+          "type": "color_property",
+          "named": true
+        },
+        {
+          "type": "icon_color_property",
+          "named": true
+        },
+        {
+          "type": "icon_position_property",
+          "named": true
+        },
+        {
+          "type": "icon_property",
+          "named": true
+        },
+        {
+          "type": "icon_size_property",
+          "named": true
+        },
+        {
+          "type": "multiple_property",
+          "named": true
+        },
+        {
+          "type": "opacity_property",
+          "named": true
+        },
+        {
+          "type": "padding_size_property",
+          "named": true
+        },
+        {
+          "type": "shape_property",
+          "named": true
+        },
+        {
+          "type": "shape_size_property",
+          "named": true
+        },
+        {
+          "type": "sizing_property",
+          "named": true
+        },
+        {
+          "type": "text_size_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "subflow_kind",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "subflow_step",
+    "named": true,
+    "fields": {
+      "kind": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "subflow_kind",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "step_statement",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tag",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "tag_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "hash_id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tags",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "tag_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "text_size_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "textSize",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "size_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "theme_color",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "try_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "step_statement",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "try_step",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "finally_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "uri",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "uri_alias",
+          "named": true
+        },
+        {
+          "type": "uri_relative",
+          "named": true
+        },
+        {
+          "type": "uri_with_schema",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_layout_direction",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "view_order_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "order",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_property",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "description_file_property",
+          "named": true
+        },
+        {
+          "type": "link_property",
+          "named": true
+        },
+        {
+          "type": "view_order_property",
+          "named": true
+        },
+        {
+          "type": "view_routing_property",
+          "named": true
+        },
+        {
+          "type": "view_string_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_routing_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "routing",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "edge_routing_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "view_rule_auto_layout",
+          "named": true
+        },
+        {
+          "type": "view_rule_global_predicate_ref",
+          "named": true
+        },
+        {
+          "type": "view_rule_group",
+          "named": true
+        },
+        {
+          "type": "view_rule_predicate",
+          "named": true
+        },
+        {
+          "type": "view_rule_rank",
+          "named": true
+        },
+        {
+          "type": "view_rule_style_or_global_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_ancestors",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "includeAncestors",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_auto_layout",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "edge_routing_value",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "view_layout_direction",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_global_predicate_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_global_style",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_group",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "border_property",
+          "named": true
+        },
+        {
+          "type": "color_property",
+          "named": true
+        },
+        {
+          "type": "opacity_property",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "view_rule_global_predicate_ref",
+          "named": true
+        },
+        {
+          "type": "view_rule_group",
+          "named": true
+        },
+        {
+          "type": "view_rule_predicate",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_predicate",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "expressions",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_rank",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expressions",
+          "named": true
+        },
+        {
+          "type": "rank_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_style",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fqn_expressions",
+          "named": true
+        },
+        {
+          "type": "notation_property",
+          "named": true
+        },
+        {
+          "type": "style_property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_rule_style_or_global_ref",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "view_rule_global_style",
+          "named": true
+        },
+        {
+          "type": "view_rule_style",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "view_string_property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "description",
+            "named": false
+          },
+          {
+            "type": "title",
+            "named": false
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "markdown_or_string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "id",
+          "named": true
+        },
+        {
+          "type": "metadata_filter_value",
+          "named": true
+        },
+        {
+          "type": "not_equal",
+          "named": true
+        },
+        {
+          "type": "sticky_dot",
+          "named": true
+        },
+        {
+          "type": "tag_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element_and",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "where_element_primary",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element_expression",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_element_or",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element_negation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_element_expression",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element_or",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "where_element_and",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_element_primary",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_element",
+          "named": true
+        },
+        {
+          "type": "where_element_expression",
+          "named": true
+        },
+        {
+          "type": "where_element_negation",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "id",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "eq",
+          "named": true
+        },
+        {
+          "type": "id",
+          "named": true
+        },
+        {
+          "type": "metadata_filter_value",
+          "named": true
+        },
+        {
+          "type": "not_equal",
+          "named": true
+        },
+        {
+          "type": "participant",
+          "named": true
+        },
+        {
+          "type": "sticky_dot",
+          "named": true
+        },
+        {
+          "type": "tag_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation_and",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "where_relation_primary",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation_expression",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_relation_or",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation_negation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_relation_expression",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation_or",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "where_relation_and",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "where_relation_primary",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_relation",
+          "named": true
+        },
+        {
+          "type": "where_relation_expression",
+          "named": true
+        },
+        {
+          "type": "where_relation_negation",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": "*",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": "->",
+    "named": false
+  },
+  {
+    "type": "-[",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": ";",
+    "named": false
+  },
+  {
+    "type": "<-",
+    "named": false
+  },
+  {
+    "type": "<->",
+    "named": false
+  },
+  {
+    "type": "BottomTop",
+    "named": false
+  },
+  {
+    "type": "LeftRight",
+    "named": false
+  },
+  {
+    "type": "RightLeft",
+    "named": false
+  },
+  {
+    "type": "TopBottom",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "]->",
+    "named": false
+  },
+  {
+    "type": "]<->",
+    "named": false
+  },
+  {
+    "type": "add",
+    "named": false
+  },
+  {
+    "type": "agent",
+    "named": false
+  },
+  {
+    "type": "alt",
+    "named": false
+  },
+  {
+    "type": "amber",
+    "named": false
+  },
+  {
+    "type": "and",
+    "named": false
+  },
+  {
+    "type": "auto",
+    "named": false
+  },
+  {
+    "type": "autoLayout",
+    "named": false
+  },
+  {
+    "type": "blue",
+    "named": false
+  },
+  {
+    "type": "border",
+    "named": false
+  },
+  {
+    "type": "bottom",
+    "named": false
+  },
+  {
+    "type": "break",
+    "named": false
+  },
+  {
+    "type": "browser",
+    "named": false
+  },
+  {
+    "type": "bucket",
+    "named": false
+  },
+  {
+    "type": "catch",
+    "named": false
+  },
+  {
+    "type": "color",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "component",
+    "named": false
+  },
+  {
+    "type": "crow",
+    "named": false
+  },
+  {
+    "type": "cylinder",
+    "named": false
+  },
+  {
+    "type": "dashed",
+    "named": false
+  },
+  {
+    "type": "deployment",
+    "named": false
+  },
+  {
+    "type": "deploymentNode",
+    "named": false
+  },
+  {
+    "type": "description",
+    "named": false
+  },
+  {
+    "type": "descriptionFile",
+    "named": false
+  },
+  {
+    "type": "diagram",
+    "named": false
+  },
+  {
+    "type": "diamond",
+    "named": false
+  },
+  {
+    "type": "diff",
+    "named": false
+  },
+  {
+    "type": "document",
+    "named": false
+  },
+  {
+    "type": "dot",
+    "named": false
+  },
+  {
+    "type": "dot",
+    "named": true
+  },
+  {
+    "type": "dot_underscore",
+    "named": true
+  },
+  {
+    "type": "dot_wildcard",
+    "named": true
+  },
+  {
+    "type": "dotted",
+    "named": false
+  },
+  {
+    "type": "dynamic",
+    "named": false
+  },
+  {
+    "type": "dynamicPredicateGroup",
+    "named": false
+  },
+  {
+    "type": "element",
+    "named": false
+  },
+  {
+    "type": "element.kind",
+    "named": false
+  },
+  {
+    "type": "element.tag",
+    "named": false
+  },
+  {
+    "type": "else",
+    "named": false
+  },
+  {
+    "type": "eq",
+    "named": true
+  },
+  {
+    "type": "exclude",
+    "named": false
+  },
+  {
+    "type": "extend",
+    "named": false
+  },
+  {
+    "type": "extends",
+    "named": false
+  },
+  {
+    "type": "false",
+    "named": false
+  },
+  {
+    "type": "finally",
+    "named": false
+  },
+  {
+    "type": "fixed",
+    "named": false
+  },
+  {
+    "type": "float",
+    "named": true
+  },
+  {
+    "type": "from",
+    "named": false
+  },
+  {
+    "type": "global",
+    "named": false
+  },
+  {
+    "type": "gray",
+    "named": false
+  },
+  {
+    "type": "green",
+    "named": false
+  },
+  {
+    "type": "group",
+    "named": false
+  },
+  {
+    "type": "hash",
+    "named": true
+  },
+  {
+    "type": "head",
+    "named": false
+  },
+  {
+    "type": "hex",
+    "named": true
+  },
+  {
+    "type": "icon",
+    "named": false
+  },
+  {
+    "type": "iconColor",
+    "named": false
+  },
+  {
+    "type": "iconPosition",
+    "named": false
+  },
+  {
+    "type": "iconSize",
+    "named": false
+  },
+  {
+    "type": "icons",
+    "named": false
+  },
+  {
+    "type": "id_terminal",
+    "named": true
+  },
+  {
+    "type": "if",
+    "named": false
+  },
+  {
+    "type": "import",
+    "named": false
+  },
+  {
+    "type": "include",
+    "named": false
+  },
+  {
+    "type": "includeAncestors",
+    "named": false
+  },
+  {
+    "type": "indigo",
+    "named": false
+  },
+  {
+    "type": "instance",
+    "named": false
+  },
+  {
+    "type": "instanceOf",
+    "named": false
+  },
+  {
+    "type": "is",
+    "named": false
+  },
+  {
+    "type": "kind",
+    "named": false
+  },
+  {
+    "type": "large",
+    "named": false
+  },
+  {
+    "type": "left",
+    "named": false
+  },
+  {
+    "type": "lg",
+    "named": false
+  },
+  {
+    "type": "lib_icon",
+    "named": true
+  },
+  {
+    "type": "likec4lib",
+    "named": false
+  },
+  {
+    "type": "line",
+    "named": false
+  },
+  {
+    "type": "link",
+    "named": false
+  },
+  {
+    "type": "loop",
+    "named": false
+  },
+  {
+    "type": "markdown_string",
+    "named": true
+  },
+  {
+    "type": "max",
+    "named": false
+  },
+  {
+    "type": "md",
+    "named": false
+  },
+  {
+    "type": "medium",
+    "named": false
+  },
+  {
+    "type": "metadata",
+    "named": false
+  },
+  {
+    "type": "min",
+    "named": false
+  },
+  {
+    "type": "mobile",
+    "named": false
+  },
+  {
+    "type": "model",
+    "named": false
+  },
+  {
+    "type": "multiple",
+    "named": false
+  },
+  {
+    "type": "muted",
+    "named": false
+  },
+  {
+    "type": "navigateTo",
+    "named": false
+  },
+  {
+    "type": "node",
+    "named": false
+  },
+  {
+    "type": "none",
+    "named": false
+  },
+  {
+    "type": "normal",
+    "named": false
+  },
+  {
+    "type": "not",
+    "named": false
+  },
+  {
+    "type": "not_equal",
+    "named": true
+  },
+  {
+    "type": "notation",
+    "named": false
+  },
+  {
+    "type": "notes",
+    "named": false
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "odiamond",
+    "named": false
+  },
+  {
+    "type": "odot",
+    "named": false
+  },
+  {
+    "type": "of",
+    "named": false
+  },
+  {
+    "type": "onormal",
+    "named": false
+  },
+  {
+    "type": "opacity",
+    "named": false
+  },
+  {
+    "type": "open",
+    "named": false
+  },
+  {
+    "type": "opt",
+    "named": false
+  },
+  {
+    "type": "or",
+    "named": false
+  },
+  {
+    "type": "order",
+    "named": false
+  },
+  {
+    "type": "ortho",
+    "named": false
+  },
+  {
+    "type": "padding",
+    "named": false
+  },
+  {
+    "type": "par",
+    "named": false
+  },
+  {
+    "type": "parallel",
+    "named": false
+  },
+  {
+    "type": "percent",
+    "named": true
+  },
+  {
+    "type": "person",
+    "named": false
+  },
+  {
+    "type": "predicate",
+    "named": false
+  },
+  {
+    "type": "predicateGroup",
+    "named": false
+  },
+  {
+    "type": "primary",
+    "named": false
+  },
+  {
+    "type": "queue",
+    "named": false
+  },
+  {
+    "type": "rank",
+    "named": false
+  },
+  {
+    "type": "rectangle",
+    "named": false
+  },
+  {
+    "type": "red",
+    "named": false
+  },
+  {
+    "type": "relationship",
+    "named": false
+  },
+  {
+    "type": "remove",
+    "named": false
+  },
+  {
+    "type": "rgb",
+    "named": false
+  },
+  {
+    "type": "rgba",
+    "named": false
+  },
+  {
+    "type": "right",
+    "named": false
+  },
+  {
+    "type": "routing",
+    "named": false
+  },
+  {
+    "type": "same",
+    "named": false
+  },
+  {
+    "type": "secondary",
+    "named": false
+  },
+  {
+    "type": "sequence",
+    "named": false
+  },
+  {
+    "type": "shape",
+    "named": false
+  },
+  {
+    "type": "sink",
+    "named": false
+  },
+  {
+    "type": "size",
+    "named": false
+  },
+  {
+    "type": "sizing",
+    "named": false
+  },
+  {
+    "type": "sky",
+    "named": false
+  },
+  {
+    "type": "slate",
+    "named": false
+  },
+  {
+    "type": "sm",
+    "named": false
+  },
+  {
+    "type": "small",
+    "named": false
+  },
+  {
+    "type": "solid",
+    "named": false
+  },
+  {
+    "type": "source",
+    "named": false
+  },
+  {
+    "type": "specification",
+    "named": false
+  },
+  {
+    "type": "spline",
+    "named": false
+  },
+  {
+    "type": "sticky_dot",
+    "named": true
+  },
+  {
+    "type": "storage",
+    "named": false
+  },
+  {
+    "type": "string",
+    "named": true
+  },
+  {
+    "type": "style",
+    "named": false
+  },
+  {
+    "type": "styleGroup",
+    "named": false
+  },
+  {
+    "type": "summary",
+    "named": false
+  },
+  {
+    "type": "tag",
+    "named": false
+  },
+  {
+    "type": "tail",
+    "named": false
+  },
+  {
+    "type": "target",
+    "named": false
+  },
+  {
+    "type": "technology",
+    "named": false
+  },
+  {
+    "type": "textSize",
+    "named": false
+  },
+  {
+    "type": "title",
+    "named": false
+  },
+  {
+    "type": "top",
+    "named": false
+  },
+  {
+    "type": "true",
+    "named": false
+  },
+  {
+    "type": "try",
+    "named": false
+  },
+  {
+    "type": "uri_alias",
+    "named": true
+  },
+  {
+    "type": "uri_relative",
+    "named": true
+  },
+  {
+    "type": "uri_with_schema",
+    "named": true
+  },
+  {
+    "type": "variant",
+    "named": false
+  },
+  {
+    "type": "vee",
+    "named": false
+  },
+  {
+    "type": "view",
+    "named": false
+  },
+  {
+    "type": "views",
+    "named": false
+  },
+  {
+    "type": "when",
+    "named": false
+  },
+  {
+    "type": "where",
+    "named": false
+  },
+  {
+    "type": "with",
+    "named": false
+  },
+  {
+    "type": "xl",
+    "named": false
+  },
+  {
+    "type": "xlarge",
+    "named": false
+  },
+  {
+    "type": "xs",
+    "named": false
+  },
+  {
+    "type": "xsmall",
+    "named": false
+  },
+  {
+    "type": "{",
+    "named": false
+  },
+  {
+    "type": "}",
+    "named": false
+  }
+]

@@ -1,0 +1,4 @@
+[tools]
+just = "1.59.0"
+node = "26.13.1"
+tree-sitter = "0.27.3"
